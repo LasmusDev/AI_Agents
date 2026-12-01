@@ -11,11 +11,13 @@ public class IKFootSolver : MonoBehaviour
     [SerializeField] float stepDistance = 0.41f;
     [SerializeField] float stepHeight = 1;
     [SerializeField] Vector3 footOffset = default;
+    [SerializeField] Vector3 rotationOffsetEuler = Vector3.zero;
     float footSpacing;
     Vector3 oldPosition, currentPosition, newPosition;
     Vector3 oldNormal, currentNormal, newNormal;
     float lerp;
     Quaternion oldRotation, currentRotation, newRotation;
+    Quaternion initialRotationOffset;
 
     private void Start()
     {
@@ -27,7 +29,9 @@ public class IKFootSolver : MonoBehaviour
         
         Vector3 forwardOnPlane = Vector3.ProjectOnPlane(body.forward, currentNormal);
         if (forwardOnPlane.sqrMagnitude < 0.0001f) forwardOnPlane = transform.forward;
-        oldRotation = currentRotation = newRotation = Quaternion.LookRotation(forwardOnPlane, currentNormal);
+        Quaternion baseLookRotation = Quaternion.LookRotation(forwardOnPlane, currentNormal);
+        initialRotationOffset = Quaternion.Inverse(baseLookRotation) * transform.rotation;
+        oldRotation = currentRotation = newRotation = transform.rotation;
     }
 
     
@@ -35,8 +39,8 @@ public class IKFootSolver : MonoBehaviour
     void Update()
     {
         transform.position = currentPosition;
-        
-        transform.rotation = currentRotation;
+
+        transform.rotation = currentRotation * Quaternion.Euler(rotationOffsetEuler);
 
         //Cast a ray from the right of the body, downwards
         Ray ray = new Ray(body.position + (body.right * footSpacing), Vector3.down);
@@ -54,7 +58,8 @@ public class IKFootSolver : MonoBehaviour
                 // neue Zielrotation berechnen: Körper-Forward auf die Bodenebene projizieren
                 Vector3 targetForward = Vector3.ProjectOnPlane(body.forward, newNormal);
                 if (targetForward.sqrMagnitude < 0.0001f) targetForward = transform.forward;
-                newRotation = Quaternion.LookRotation(targetForward, newNormal);
+                Quaternion targetLookRotation = Quaternion.LookRotation(targetForward, newNormal);
+                newRotation = targetLookRotation * initialRotationOffset;
             }
         }
 
@@ -94,4 +99,4 @@ public class IKFootSolver : MonoBehaviour
     {
         return lerp < 1;
     }
-}
+} 

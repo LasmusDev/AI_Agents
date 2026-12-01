@@ -5129,7 +5129,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -4748361991329772099, guid: e054deff09901ca4189213a2446b66fd, type: 3}
       propertyPath: m_ApplyRootMotion
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e054deff09901ca4189213a2446b66fd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -16040,6 +16040,7 @@ MonoBehaviour:
   stepDistance: 0.2
   stepHeight: 0.3
   footOffset: {x: 0, y: 0, z: 0}
+  rotationOffsetEuler: {x: -120.5, y: -166.44, z: 0}
 --- !u!4 &742327210
 Transform:
   m_ObjectHideFlags: 0
@@ -19456,6 +19457,7 @@ MonoBehaviour:
   stepDistance: 0.4
   stepHeight: 0.1
   footOffset: {x: 0, y: 0, z: 0}
+  rotationOffsetEuler: {x: 0, y: 0, z: 0}
 --- !u!1 &912829581
 GameObject:
   m_ObjectHideFlags: 0
@@ -25568,6 +25570,7 @@ MonoBehaviour:
   stepDistance: 0.2
   stepHeight: 0.3
   footOffset: {x: 0, y: 0, z: 0}
+  rotationOffsetEuler: {x: 240, y: 166.44, z: 0}
 --- !u!1 &1281055146
 GameObject:
   m_ObjectHideFlags: 0
@@ -27001,6 +27004,7 @@ MonoBehaviour:
   stepDistance: 0.4
   stepHeight: 0.1
   footOffset: {x: 0, y: 0, z: 0}
+  rotationOffsetEuler: {x: 0, y: 0, z: 0}
 --- !u!4 &1329572115
 Transform:
   m_ObjectHideFlags: 0
@@ -28732,6 +28736,7 @@ MonoBehaviour:
   stepDistance: 0.2
   stepHeight: 0.3
   footOffset: {x: 0, y: 0, z: 0}
+  rotationOffsetEuler: {x: -120.5, y: -166.44, z: 0}
 --- !u!1 &1436889913
 GameObject:
   m_ObjectHideFlags: 0
@@ -39646,6 +39651,7 @@ MonoBehaviour:
   stepDistance: 0.2
   stepHeight: 0.3
   footOffset: {x: 0, y: 0, z: 0}
+  rotationOffsetEuler: {x: 240, y: 166.44, z: 0}
 --- !u!1 &2066718429
 GameObject:
   m_ObjectHideFlags: 0
