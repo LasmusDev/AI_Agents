@@ -5122,7 +5122,7 @@ PrefabInstance:
     - target: {fileID: -4748361991329772099, guid: e054deff09901ca4189213a2446b66fd, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 1720c98616a0f194dae551fe7645b49b, type: 2}
+      objectReference: {fileID: 0}
     - target: {fileID: -4748361991329772099, guid: e054deff09901ca4189213a2446b66fd, type: 3}
       propertyPath: m_CullingMode
       value: 1
@@ -9712,7 +9712,7 @@ MonoBehaviour:
     ikTarget: {fileID: 234744059}
     trackingPositionOffset: {x: 0, y: 0, z: 0}
     trackingRotationOffset: {x: 0, y: 0, z: 0}
-  VRRig: {fileID: 0}
+  VRRig: {fileID: 550249702}
   headBodyPositionOffset: {x: 0, y: -0.69, z: 0}
   headBodyYawOffset: 0
 --- !u!95 &450694688 stripped
