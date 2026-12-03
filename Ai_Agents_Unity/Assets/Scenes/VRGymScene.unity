@@ -32032,7 +32032,7 @@ MonoBehaviour:
   beatsPerStep: 2
   smoothTime: 0.2
   anticipationBeats: 2
-  swapHands: 1
+  swapHands: 0
   invertXAxis: 0
   headBodyOffset: {x: 0, y: -0.6, z: 0}
   minChestDistance: 0.25

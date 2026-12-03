@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: E_Hands Raised
   m_EditorClassIdentifier: 
   limbRequirements:
-  - limb: 2
+  - limb: 1
     tolerance: 1
     relativeRot: {x: 0, y: 0, z: 0, w: 0}
     relativePos: {x: 0.3, y: 1.8, z: 0}
-  - limb: 1
+  - limb: 2
     tolerance: 1
     relativeRot: {x: 0, y: 0, z: 0, w: 0}
     relativePos: {x: -0.3, y: 1.8, z: 0}
