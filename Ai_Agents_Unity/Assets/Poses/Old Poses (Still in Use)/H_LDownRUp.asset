@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: H_LDownRUp
   m_EditorClassIdentifier: Assembly-CSharp::PlayerPoseEngine.Scripts.PlayerPose
   limbRequirements:
-  - limb: 2
+  - limb: 1
     tolerance: 0.3
     relativeRot: {x: 0, y: 0, z: 0, w: 0}
     relativePos: {x: 0.32242298, y: 0.6117034, z: -0.06869793}
-  - limb: 1
+  - limb: 2
     tolerance: 0.3
     relativeRot: {x: 0, y: 0, z: 0, w: 0}
     relativePos: {x: -0.16718483, y: 1.9421118, z: 0.12952137}
